@@ -17,4 +17,6 @@ ssh pi@192.168.1.XXX
 ```
 Where the IP address is the address of the raspberry Pi.
 
+Or, you can install bonjour/zeroconf by following this tutorial: https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
+
 The password is 'cubegarden' by default.
