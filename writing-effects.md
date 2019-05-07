@@ -7,6 +7,12 @@
 # accessing sensor data
 ## accelerometer
 ## temperature
+* can be read using the command analogReadTemperature()
+  * returns an int32 which = current temp in milli dec C
+* is updated every 0.5s according to the timer event in app-dummy.c
+* temperature sensor is inside the CPU chip itself
+  * self-heating of the CPU will offset temp, please consider this re min values for any effects.
+
 ## microphone
 ## barometer
 ## IMU
