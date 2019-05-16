@@ -6,6 +6,19 @@
 * **do not hardcode the shift value** when setting LED colors in your effects - brightness needs to be modified globally during times like charging, change in ambient lighting, etc.  
 # accessing sensor data
 ## accelerometer
+### current accel values in x, y, and z directions
+* these values are provided by the IMU (does gyro and accel)
+* to get accelerometer values:
+  * ``#include "gyro.h"`` at the top of your file if it isn't there already.
+  * use this data structure: ``struct accel_data data;``
+  * then call this function to populate the xyz accel values: ``gyro_Get_X_Axes(&data);``
+    * X in this case stands for accelerometer!
+  * data.x, data.y, and data.z contain values in G * 1000.  
+### freefall detection
+* this is also detected by the IMU, so you must ``#include "gyro.h"``
+* this is already included in led.h, there is an int variable called 'bumped' that gets set to 1 whenever freefall is detected.
+  * after doing ``if(bumped)`` don't forget to reset bumped = 0 at some point.
+
 ## temperature
 * can be read using the command analogReadTemperature()
   * returns an int32 which = current temp in milli dec C
