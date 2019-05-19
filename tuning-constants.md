@@ -5,3 +5,7 @@ Therefore, there are constants we can modify from the master badge in order to a
 * dB low threshold
 * dB high threshold
 * pedometer sensitivity 
+* BARO_CHANGE_SENSITIVITY (amount in mPa use to trigger an indication that pressure has changed suddenly)
+  * 20 is default
+* BARO_HISTORY (number of readings use to determine the current avg barometric pressure)
+  * 32 is default
