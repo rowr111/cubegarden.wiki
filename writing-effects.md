@@ -20,16 +20,13 @@
   * after doing ``if(bumped)`` don't forget to reset bumped = 0 at some point.
 
 ## temperature
-* can be read using the command analogReadTemperature()
-  * returns an int32 which = current temp in milli dec C
-* is updated every 0.5s according to the timer event in app-dummy.c
-* temperature sensor is inside the CPU chip itself
-  * self-heating of the CPU will offset temp, please consider this re min values for any effects.
+* temperature readings are also done by the barometer thread in main.c (same sensor does barometer and temp)
+* ``baro_temp`` is the float value you can access for your effects
 
 ## microphone
 ## barometer
 * barometer readings are done by a thread in main.c (reading this on your own will cause undue work on the processor!)
-  * ``baro_avg`` is obtained by averaging ``BARO_HISTORY`` number of readings
+  * ``baro_avg`` is the value in mPa obtained by averaging ``BARO_HISTORY`` number of readings
     * if you are using ``baro_avg`` you must also check that ``baro_avg_valid == 1``.  This means that the full number of readings have been taken (this will take a little bit after startup).
   * when the next reading is ``BARO_CHANGE_SENSITIVITY`` (in mPa) outside of ``baro_avg``, ``pressureChanged()`` is called in the led file.
 * the static variable ``pressure_changed`` in led.c will be set to 1.  This is what you use to determine if pressure changed abruptly!
