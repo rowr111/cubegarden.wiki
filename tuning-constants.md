@@ -9,3 +9,5 @@ Therefore, there are constants we can modify from the master badge in order to a
   * 20 is default
 * BARO_HISTORY (number of readings use to determine the current avg barometric pressure)
   * 32 is default
+* tap and double-tap sensitivity (gyro)
+  * LSM6DS3_TAP_THRESHOLD_MID_LOW is default
