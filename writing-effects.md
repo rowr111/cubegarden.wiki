@@ -10,7 +10,7 @@
 * these values are provided by the IMU (does gyro and accel)
 * to get accelerometer values:
   * ``#include "gyro.h"`` at the top of your file if it isn't there already.
-  * use this data structure: ``struct accel_data data;``
+  * use the struct ``accel_data`` as the variable type you'll populate with accel data: ``struct accel_data data;``
   * then call this function to populate the xyz accel values: ``gyro_Get_X_Axes(&data);``
     * X in this case stands for accelerometer!
   * data.x, data.y, and data.z contain values in G * 1000.  
@@ -28,7 +28,19 @@
 
 ## microphone
 ## barometer
-## IMU
+* barometer readings are done by a thread in main.c (reading this on your own will cause undue work on the processor!)
+  * ``baro_avg`` is obtained by averaging ``BARO_HISTORY`` number of readings
+    * if you are using ``baro_avg`` you must also check that ``baro_avg_valid == 1``.  This means that the full number of readings have been taken (this will take a little bit after startup).
+  * when the next reading is ``BARO_CHANGE_SENSITIVITY`` (in mPa) outside of ``baro_avg``, ``pressureChanged()`` is called in the led file.
+* the static variable ``pressure_changed`` in led.c will be set to 1.  This is what you use to determine if pressure changed abruptly!
+  * you must reset this value to 0 yourself.
+
+## gyro
+### single tap detection
+* single tap (or smack?) of the cube will trigger an event that calls the method ``singletap()`` in led.c.  
+  * This will then set the static variable ``singletapped`` in led.c to 1.  This is what you use to determine if someone smacked the cube once.
+    * you must reset this value to 0 yourself.
+* tap (both single and double tap) has a sensitivity setting, it is LSM6DS3_TAP_THRESHOLD_MID_LOW by default.
 
 # paging from badges
 There is a command line option to let you simulate a page - type 'page'
