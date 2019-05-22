@@ -1,9 +1,16 @@
 * effects can be found in led.c
 * please make a comment to indicate which effects you have written so that people can ask if they have qs 
-# a note about brightness
+* the alphabetically first effect will be the default effect upon start
+  * if you are testing an effect, you can temporarily rename it in the call that adds the effect to the list. ex: ```orchard_effects("AAAstrobe", strobePatternFB);```
+## a note about brightness
 * The methods that set the LEDs all contain a int8 parameter called 'shift' that is used to dim the brightness of the LEDs - it does so by doing a right bitshift >> (x >> n is like doing x/(2^n)) on the LED color values.
 * shift is set to 2 by default, which means the brightness is set to 25% of full brightness. 
 * **do not hardcode the shift value** when setting LED colors in your effects - brightness needs to be modified globally during times like charging, change in ambient lighting, etc.  
+# color
+* There are two ways you can think about color - RGB or HSV (hue, saturation, value(brightness)).  
+* The LEDs need RBG values, but HSV values seem to provided a more pleasing (less harsh, RGBy) experience.  
+* It's advisable to do your colors in HSV, and then convert to RGB.  
+  * There are handy conversion functions ```HsvToRgb(HsvColor hsv)``` and ```RgbToHsv(RgbColor rgb)``` to help you with this.
 # accessing sensor data
 ## accelerometer
 ### current accel values in x, y, and z directions
