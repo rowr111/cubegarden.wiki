@@ -107,3 +107,22 @@ Everything should clear out and you are now connected directly to the controller
 * If you type '**help**' and press enter you should see a list of commands you can issue to the badge.
 * Debugging output you add to the code will also print to this window.
 * To quit out of a screen session "gracefully", type control-A, then \, and then q
+
+# Writing Code and Debugging
+
+## Writing Code
+There are a few options for writing/editing the code:
+* directly on the raspberry pi via text editors like emacs, vi, nano, etc. 
+* write code on your own computer using something like VS Code and then push your changes to the raspberry pi:
+  * options here include:
+    * `rsync -aiv -e ssh yourcodesource  pi@XXX.XX.XX.XXX:code/cubegarden/`
+
+## Debugging using gdb
+
+[Here's a quick example of using gdb](https://asciinema.org/a/241415).
+
+To look at OS threads in GDB, add the symbols from the orchard.elf file you built at load address 0:
+
+    (gdb) add-symbol-file [path-to-orchard.elf] 0
+
+You should now be able to look at threads using "info thr", and change threads with "thr [pid]".
