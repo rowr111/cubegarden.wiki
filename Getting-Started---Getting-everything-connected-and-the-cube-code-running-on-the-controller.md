@@ -31,9 +31,10 @@ git config -—global user.name "mygithubusername"
 git config -—global user.email "mygithubemail"
 ```
 ### connecting the raspberry pi to the board
-The cubegarden will have its own controller, but you can also use a BM17 badge for development:
+The cubegarden will have its own controller, but you can also use a BM17 badge for development.
 * Using the controller specifically manufactured for cubegarden - the rapsberry pi will plug directly into the cube controller's header.
   * Be sure to align pin 1 correctly, or you will damage the hardware.
+  * you can check how it's supposed to look [here](https://drive.google.com/open?id=1jawERA3NHvPnh7iqPWIt4_L-GX-NbgLq) and [here](https://drive.google.com/open?id=1nWrvwLCrtAfugTDn5adPcPsclPr4w8UA).
 * Using a BM17 badge - please use the instructions [here](https://github.com/rowr111/cubegarden/wiki/wire-a-badge-to-a-raspberry-pi) to wire the badge to the raspberry pi.
   * **you must plug in the badge to usb power as well has having the battery connected in order to connect**
   * turning the badge off after cubegarden code has been pushed to it:  
