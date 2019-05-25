@@ -7,3 +7,6 @@ limited time effects:
 
 implementation ideas
 * maybe A sends perm effect, B sends as temp effect
+
+other ideas:
+* special patterns that are only accessible depending on the number of cubes
