@@ -11,6 +11,10 @@
 * The LEDs need RBG values, but HSV values seem to provided a more pleasing (less harsh, RGBy) experience.  
 * It's advisable to do your colors in HSV, and then convert to RGB.  
   * There are handy conversion functions ```HsvToRgb(HsvColor hsv)``` and ```RgbToHsv(RgbColor rgb)``` to help you with this.
+* a set of HSV colors is provided to you - it is recommended to use these colors. (so that their properties can be easily modified at run time by the master)
+  * the number of hues is ```numOfBaseHsvColors``` and it is modifiable by a shell command within the fx commands
+    * there are also settings for the saturation and brightness of these base HSV colors that can be also modified via shell command.
+  * to get a ```struct HsvColor``` call the function ```getBaseHsvColor(uint8_t index)``` passing in the (1 based) index of the color you'd like out of the max of numOfBaseHsvColors.
 # accessing sensor data
 ## accelerometer
 ### current accel values in x, y, and z directions
