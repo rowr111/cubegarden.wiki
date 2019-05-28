@@ -1,6 +1,12 @@
 special modes:
 * twister
 * whack-a-mole
+  * so you just have each cube pick a random number (say in 1-25), if it happens to be 4, light up
+  * if it gets whacked, it transmits a pulse that tells the rest of the cubes to re-roll
+  * you'll get an average of two cubes lighting per whack or something like that
+  * you can then have each cube pick a random number of milliseconds and then if it's lit transmit a pulse saying it's lit
+  * if nobody hears anything after say 200 milliseconds, everyone rerolls and listens again
+    * you rely on the randomness to avoid collisions of radio transmissions
 
 limited time effects:
 * explosion effect (all go from dim to super bright over a couple seconds, then sparkle back to dim)
