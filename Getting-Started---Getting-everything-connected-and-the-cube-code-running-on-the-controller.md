@@ -36,7 +36,7 @@ git config -—global user.name "mygithubusername"
 git config -—global user.email "mygithubemail"
 ```
 ### connecting the raspberry pi to the board
-The cubegarden will have its own controller, but you can also use a BM17 badge for development.
+The cubegarden has its own board, but you must also use a BM17 badge if you want to do development of the master badge.
 * Using the controller specifically manufactured for cubegarden - the rapsberry pi will plug directly into the cube controller's header.
   * Be sure to align pin 1 correctly, or you will damage the hardware.
   * you can check how it's supposed to look [here](https://drive.google.com/open?id=1jawERA3NHvPnh7iqPWIt4_L-GX-NbgLq) and [here](https://drive.google.com/open?id=1nWrvwLCrtAfugTDn5adPcPsclPr4w8UA).
@@ -89,11 +89,15 @@ Next, we'll start the software used to push the code and do debugging later:
 What these commands do:
 * The first command starts gdb.
 * The second command connects to openocd, which is a port at localhost:3333
-* The third command loads your most recent code build into the badge, permanently overwriting
+* The third command loads your most recent code build into the cube board/badge, permanently overwriting
 the previous code contents.
 
-If this succeeds, press c and enter to continue, and the code should be running on the badge.
+If this succeeds, press c and enter to continue, and the code should be running on the cube board/badge.
 This is the window from which you can do debugging tasks later - set breakpoints and observe variables, etc.
+
+## To compile and load the master badge code:
+  * run the build and gdb commands from ~/code/cubegarden/src-heart
+  * replace ```load build/cube.elf``` with ```load build/cubemaster.elf```
 
 ## Step 5: Connect to the serial port to enable giving the controller direct commands and view debugging output
 * Open yet another ssh connection to the raspberry pi (still keep all existing connections open)
@@ -109,7 +113,7 @@ Everything should clear out and you are now connected directly to the controller
 
 **Hooray!  You are set up and the code is running!!**
 
-* If you type '**help**' and press enter you should see a list of commands you can issue to the badge.
+* If you type '**help**' and press enter you should see a list of commands you can issue to the cube board/badge.
 * Debugging output you add to the code will also print to this window.
 * To quit out of a screen session "gracefully", type control-A, then \, and then q
 
