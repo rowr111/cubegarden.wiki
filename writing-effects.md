@@ -1,7 +1,10 @@
+## effect location and general guidelines
 * effects can be found in the fx folder, which is used by both src and src-heart builds.
   * if your code contains items that will break the src-heart build, you MUST make a version of your effect that will run on the heart badges using ```#ifndef MASTER_BADGE``` - see existing effects to understand what to do.
 * please make helpful comments explaining the design of your effect at the top 
 * the alphabetically first effect will be the default effect upon start (unless it is a temporary effect, which cannot be the first effect)
+## how are effects run?
+
 ## a note about brightness
 * The methods that set the LEDs all contain a int8 parameter called 'shift' that is used to dim the brightness of the LEDs - it does so by doing a right bitshift >> (x >> n is like doing x/(2^n)) on the LED color values.
 * shift is set to 2 by default, which means the brightness is set to 25% of full brightness. 
