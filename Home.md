@@ -1,22 +1,11 @@
 Welcome to the cubegarden wiki!
 
-# Setting up the dev environment
+# about the cubes - overall structure
 
-You will need Wired ethernet and bonjour (autoconf) service on your machine, or the ability to view the DHCP leases. Alternatively, you can plug the raspberry pi into a monitor and watch it boot to determine the IP address.
+Each cube board is mounted inside a lens module which contains the board and the battery.  This module is then screwed into the main cube body and is theoretically weatherproof. There are two things you can access from the bottom of the cube:
+1. a charging port - use a standard 5V plug charger to charge the cube
+2. a button - pressing the button once will advance to the next lighting pattern, pressing the button and holding it down will turn the cube off.
 
-If you have bonjour, you can login to the raspberry pi by simply doing:
+The cubes can operate just fine independently, but when you have multiple cubes together, they can be coordinated and controlled by a 'master badge' which is a BM2017 heart badge that has been updated with special code for the cubegarden. The cubes communicate with the master badge via radio.
 
-```
-ssh pi@cubedev.local
-```
-
-If you don't have bonjour, determine the local IP address and log in with
-
-```
-ssh pi@192.168.1.XXX
-```
-Where the IP address is the address of the raspberry Pi.
-
-Or, you can install bonjour/zeroconf by following this tutorial: https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
-
-The password is 'cubegarden' by default.
+The cubes are also responsive to paging from existing BM2017 heart badges.
