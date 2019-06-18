@@ -10,8 +10,13 @@ Included items:
 * openocd (how we connect to the cube's electronics) is already installed
 
 Notes about connecting/shutting down the raspberry pi:
-* you must first plug the rapsberry pi into a hdmi monitor and configure it to be on your wireless network.
-  * login:  username is 'pi', pw is (ask us!)
+* you must first configure your raspberry pi to be on your wireless network.
+  * You can plug the raspberry pi into a monitor and watch it boot to determine the IP address.
+  * Or, you will need Wired ethernet and bonjour (autoconf) service on your machine, or the ability to view the DHCP leases. 
+    * If you have bonjour, you can login to the raspberry pi by simply doing: ```ssh pi@cubedev.local```
+      * If you don't have bonjour, determine the local IP address and log in with ```ssh pi@192.168.1.XXX``` where the IP address is the address of the raspberry Pi.
+      * Or, you can install bonjour/zeroconf by following this tutorial: https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
+  * login:  username is 'pi', pw is 'cubegarden' by default.
 * after the rpi is set up on your wireless network, you can use ssh from a computer on your network to connect to it:
   * this command from Terminal (mac) or powershell (windows) should do the trick: `ssh pi@cubedev.local`
 * you **must** shut down the raspberry pi, it is not an arduino that you can unplug freely.  
