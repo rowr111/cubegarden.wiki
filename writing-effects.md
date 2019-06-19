@@ -1,8 +1,11 @@
 ## effect location and general guidelines
 * effects can be found in the fx folder, which is used by both src and src-heart builds.
-  * if your code contains items that will break the src-heart build, you MUST make a version of your effect that will run on the heart badges using ```#ifndef MASTER_BADGE``` - see existing effects to understand what to do.
+  * you MUST add a version of your effect that will run on the heart badges using ```#ifndef MASTER_BADGE``` - see existing effects to understand what to do.
+  * please name your effect file starting with fx-
+  * for the effect name to be displayed in the master badge UI - keep it as short/simple as possible.
 * please make helpful comments explaining the design of your effect at the top 
 * the alphabetically first effect will be the default effect upon start (unless it is a temporary effect, which cannot be the first effect)
+
 ## how are effects run?
 
 ## a note about brightness
