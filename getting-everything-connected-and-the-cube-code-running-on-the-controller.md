@@ -72,7 +72,7 @@ From ~/code/cubegarden/src, [run the following command](https://asciinema.org/a/
 
 The terminal will give status updates about the CPU's operation, etc.; no further interaction necessary in this window, just leave it open.
 
-## Step 4: Use GDB to push code and enable debugging
+## Step 4: Use GDB to push code to the cube board and enable debugging
 FYI: You must have both the battery plugged in **and** the charging cable connected before you can load a build to either the cubegarden board or the BM17 badge.
 
 Next, we'll start the software used to push the code and do debugging later:
@@ -94,7 +94,7 @@ the previous code contents.
 If this succeeds, press c and enter to continue, and the code should be running on the cube board/badge.
 This is the window from which you can do debugging tasks later - set breakpoints and observe variables, etc.
 
-## To compile and load the master badge code:
+## To compile and load the master badge code onto a BM17 badge:
   * run the build and gdb commands from ~/code/cubegarden/src-heart
   * replace ```load build/cube.elf``` with ```load build/cubemaster.elf```
 
