@@ -42,10 +42,7 @@ The cubegarden has its own board, but you must also use a BM17 badge if you want
   * you can check how it's supposed to look [here](https://drive.google.com/open?id=1jawERA3NHvPnh7iqPWIt4_L-GX-NbgLq) and [here](https://drive.google.com/open?id=1nWrvwLCrtAfugTDn5adPcPsclPr4w8UA).
 * Using a BM17 badge - please use the instructions [here](https://github.com/rowr111/cubegarden/wiki/wire-a-badge-to-a-raspberry-pi) to wire the badge to the raspberry pi.
   * **you must plug in the badge to usb power as well has having the battery connected in order to connect**
-  * turning the badge off after cubegarden code has been pushed to it:  
-    * you must both unplug it from USB power **and** disconnect the battery manually to turn it off.
-      * because the UI has been removed in the cubegarden code, there is no way to power down the badge besides disconnecing the battery.
-      * to disconnect the battery you must unscrew the case on the badge.
+ 
 ## Step 2: building the cubegarden code
 First, we'll get up-to-date code from git and build it:
 * Open a ssh connection to the raspberry pi.
@@ -76,6 +73,8 @@ From ~/code/cubegarden/src, [run the following command](https://asciinema.org/a/
 The terminal will give status updates about the CPU's operation, etc.; no further interaction necessary in this window, just leave it open.
 
 ## Step 4: Use GDB to push code and enable debugging
+FYI: You must have both the battery plugged in **and** the charging cable connected before you can load a build to either the cubegarden board or the BM17 badge.
+
 Next, we'll start the software used to push the code and do debugging later:
 * Open a new ssh connection to the raspberry pi (don't close the existing)
 * From ~/code/cubegarden/src, run the following commands:
