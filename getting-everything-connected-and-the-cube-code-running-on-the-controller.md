@@ -16,6 +16,7 @@ Notes about connecting/shutting down the raspberry pi:
     * If you have bonjour, you can login to the raspberry pi by simply doing: ```ssh pi@cubedev.local```
       * If you don't have bonjour, determine the local IP address and log in with ```ssh pi@192.168.1.XXX``` where the IP address is the address of the raspberry Pi.
       * Or, you can install bonjour/zeroconf by following this tutorial: https://learn.adafruit.com/bonjour-zeroconf-networking-for-windows-and-linux/overview
+      * how to config specific wifi: https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
   * login:  username is 'pi', pw is 'cubegarden' by default.
 * after the rpi is set up on your wireless network, you can use ssh from a computer on your network to connect to it:
   * this command from Terminal (mac) or powershell (windows) should do the trick: `ssh pi@cubedev.local`
