@@ -40,6 +40,9 @@ Currently modifiable from the master badge:
   * UI: 'settings', app-rad.c
 
 Other modifiable constants:
+* frequency of timing ping
+  * orchard-app.c line 658 (MASTER BADGE ONLY)
+  * currently hard coded to 30, no variable
 * REQUIRED_CUBE_PARTICIPATION
   * led.c (master badge ONLY)
   * determines how many cubes need to be double tapped DOUBLETAP_HISTORY times in order to trigger the special doubletap effect 
