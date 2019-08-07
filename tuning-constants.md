@@ -43,9 +43,11 @@ Other modifiable constants:
 * EFFECT_SEND_DUP
   * led.h (master badge ONLY)
   * number of times to resend effect for effect auto advance
+  * 5 is default
 * EFFECT_SEND_DUP_DELAY
   * led.h (master cube ONLY)
   * delay between sending effect retries for effect auto advance
+  * 27 is default 
 * cube_layout
   * led.c
   * determines cube layout for the layout offset (used in a few patterns like dropbounce and rainbowblast)
