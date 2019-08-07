@@ -42,7 +42,8 @@ Currently modifiable from the master badge:
 Other modifiable constants:
 * REQUIRED_CUBE_PARTICIPATION
   * led.c (master badge ONLY)
-  * determines how many cubes need to be double tapped in order to trigger the special effect
+  * determines how many cubes need to be double tapped DOUBLETAP_HISTORY times in order to trigger the special doubletap effect 
+  * (the special effect can be triggered at any time on any effect)
   * 5 (will be) default
 * CUBE_PARTICIPATION_EXPIRATION 
   * led.c (master badge ONLY)
