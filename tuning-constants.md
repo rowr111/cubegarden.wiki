@@ -42,11 +42,11 @@ Currently modifiable from the master badge, "A" key will transmit the selected s
 * cfg_nofun
   * turn "NO FUN MODE" on and off
   * UI: 'Tune Cubes', app-tune.c
-
-Other modifiable constants:
 * frequency of timing ping
   * orchard-app.c line 658 (MASTER BADGE ONLY)
-  * currently hard coded to 30, no variable
+  * UI: 'Tune Cubes', app-tune.c, defaults to 30, range 1-120
+
+Other modifiable constants:
 * REQUIRED_CUBE_PARTICIPATION
   * led.c (master badge ONLY)
   * determines how many cubes need to be double tapped DOUBLETAP_HISTORY times in order to trigger the special doubletap effect 
