@@ -60,7 +60,7 @@ Other modifiable constants:
 * cube_layout
   * led.c
   * determines cube layout for the layout offset (used in a few patterns like dropbounce and rainbowblast)
-  * 3 is default (donut/semicircle pattern) (1 = rows of 5 cubes, 2 = rows of 10 cubes)
+  * 1 is default (donut/semicircle pattern) (2 = rows of 10 cubes, 3 = rows of 5 cubes)
 * cube_count 
   * led.c
   * number of cubes when determining layout (used in a few patterns like dropbounce and rainbowblast)
