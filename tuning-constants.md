@@ -38,6 +38,9 @@ Currently modifiable from the master badge:
   * 0 is default
   * userconfig files (ONLY ON MASTER BADGE)
   * UI: 'settings', app-rad.c
+* cfg_nofun
+  * turn "NO FUN MODE" on and off
+  * UI: 'Tune Cubes', app-tune.c
 
 Other modifiable constants:
 * frequency of timing ping
