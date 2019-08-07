@@ -42,9 +42,14 @@ Currently modifiable from the master badge, "A" key will transmit the selected s
 * cfg_nofun
   * turn "NO FUN MODE" on and off
   * UI: 'Tune Cubes', app-tune.c
-* frequency of timing ping
+* cfg_timesync_interval
+  * frequency of timing ping
   * orchard-app.c line 658 (MASTER BADGE ONLY)
   * UI: 'Tune Cubes', app-tune.c, defaults to 30, range 1-120
+* cfg_fx_newcube_time
+  * base time delay for users to discover "new" masters (e.g. baton passes through flashing) in interactive effects
+  * UI: 'Tune Cubes', app-tune.c
+  * 4 seconds is the default
 
 Other modifiable constants:
 * REQUIRED_CUBE_PARTICIPATION
