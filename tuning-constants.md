@@ -40,6 +40,14 @@ Currently modifiable from the master badge:
   * UI: 'settings', app-rad.c
 
 Other modifiable constants:
+* REQUIRED_CUBE_PARTICIPATION
+  * led.c (master badge ONLY)
+  * determines how many cubes need to be double tapped in order to trigger the special effect
+  * 5 (will be) default
+* CUBE_PARTICIPATION_EXPIRATION 
+  * led.c (master badge ONLY)
+  * determines how long (ms) to keep cube participation in the special effect trigger in history
+  * 10000 is default
 * EFFECT_SEND_DUP
   * led.h (master badge ONLY)
   * number of times to resend effect for effect auto advance
@@ -72,8 +80,16 @@ Other modifiable constants:
   * BATON_HOLDER_INTERVAL 2000  // time between baton holder broadcast pings
   * BATON_RADIO_ACK_DUP 3   // define how many times packets are resent by default
   * BATON_RADIO_ACK_DUP_DELAY 27 // time in milliseconds to wait between resending dups
-
-* BARO_HISTORY (number of readings use to determine the current avg barometric pressure)
+* trigger related constants in trigger.c:
+  * BUMP_DEBOUNCE 300 // 300ms debounce to next bump
+  * PRESSURE_DEBOUNCE 300 // 300ms debounce to next pressure change event
+  * SINGLETAP_DEBOUNCE 300 // 300ms debounce to next singletap
+  * DOUBLETAP_DEBOUNCE 300 // 300ms debounce to next doubletap
+  * DOUBLETAP_HISTORY 10 // number of times you have to double tap to send the doubletap trigger
+* BARO_HISTORY
   * 32 is default
+  * barometer.h
+  * number of readings use to determine the current avg barometric pressure
 * tap and double-tap sensitivity (gyro)
   * LSM6DS3_TAP_THRESHOLD_MID_LOW is default
+  * gyro.h
