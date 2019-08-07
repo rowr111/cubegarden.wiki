@@ -2,7 +2,8 @@ Real world conditions may vary and cause effects to either be triggered too easi
 
 Therefore, there are constants we can modify from the master badge in order to adjust all the cubes at once to have more pleasing settings.  
 
-Currently modifiable from the master badge:
+Currently modifiable from the master badge, "A" key will transmit the selected setting, "B" key transmits all available settings:
+
 * cfg_dBbkgd
   * amount in dB used as the low threshold for dB effects
   * userconfig files
