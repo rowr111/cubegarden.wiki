@@ -63,15 +63,6 @@ Other modifiable constants:
   * led.h
   * ms that a cube will wait before forcing safety mode (theft deterrent)
   * 180000 is default
-* EFFECTS_REDRAW_MS
-  * led.h
-  * wait between running the effects thread
-  * 35 ms is default
-* MAX_ASSIGNABLE_ADDRESS
-  * address.h
-  * max number of addresses (ids) for cubes
-  * default is 253 
-  * 254 and 255 are reserved
 * baton related constants in baton.h:
   * MAX_ACTUAL_CUBES 
     * 50 (will be) default  
