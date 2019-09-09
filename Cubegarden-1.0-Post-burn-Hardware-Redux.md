@@ -11,5 +11,8 @@ Every unit that was dim after unplugging from the charger was recovered and anal
 * Unit 24 - passes all tests, no detectable errors.
 * Unit 36 - passes all tests, no detectable errors. Note on label says "dim"
 * Unit 12 - passes all tests, no detectable errors.
+* Unit 50 - passes all tests, no detectable errors.
+* Unit 46 - passes all tests, no detectable errors.
+* Unit 51 - passes all tests, no detectable errors.
 
 
