@@ -40,3 +40,13 @@ Some options:
 * $5.43 @ 100 [STM32F446RCT7TR](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F446RCT7TR/497-19358-1-ND/10063383) - 180 MHz, 128k RAM, 256k FLASH, LQFP
 
 The STM32-series of CPUs definitely look the most attractive from the bang/buck perspective, but the downside is that this will require significant tooling at the HAL level to port the code base over. However, this might be warranted seeing as how the Kinetis series looks to have been abandoned by NXP after the acquisition of Freescale.
+
+bunnie's current nomination is the STM32F411CCU6TR, at $3.814 it's a cost-down while greatly improving RAM and FLASH.
+
+# Sensors
+
+Propose dropping the barometer -- very little use of it in practice, and it's an expensive sensor. Keep the rest.
+
+Propose adding a "risk R&D" long-range IR proximity sensor. The idea is to add an IR receiver module to every cube, plus an IR blaster. Cubes will transmit IR in sequence using a baton-passing method, and measure their ambient IR environment. Changes in IR level could indicate the presence of a person near the cube, which could toggle the effect mode from e.g. a "screensaver" effect to something more interactive or battery-intensive. The IR receiver could also be dual-purposed with a remote control to assist with setup and programming of the cube.
+
+
