@@ -1,0 +1,42 @@
+# Intro
+
+This page serves as a starting point for topics of discussion for cubegarden 2.0
+
+# Battery
+
+For sure, we need a custom, properly-sized battery pack. This will be an ongoing item of investigation to try and find an optimal pack that fits in the current mold.
+
+# Maintenance UX
+
+One major challenge of Cubegarden 1.0 is it's impossible to know if the cube is plugged in and charging in bright sunlight. Possible remedies to this situation include:
+
+* A clear base lens module featuring colored LEDs firing through the base to indicate charge and charger state
+* A clear base lens module featuring a full OLED with text-based UI readout to indicate charge and charger state
+* Charger cables that indicate if sufficient current is flowing (e.g. an LED that only turns on if > 1A is present)
+* IR-modulated readout of charge state upon pressing a button (so put an IR transmitter beacon on the PCB, press the button on the back side, and data is blasted out; this would be received by a companion PCB of some type and turned into a display readout)
+
+# Cubemaster
+
+Many people have expressed a desire to get rid of the "master badge". Options include:
+
+* Self-nominated and discovered master among a herd of cubes -- bunnie thinks this would be a terrible idea because if the nomination breaks it'll be impossible to find the rogue master and reset the situation (you'd have to go to all 50 cubes and individually shut them off and turn them on again)
+* "Master badge" emulated using android/iOS device + Feather -- bunnie thinks this could be challenging because now we add maintaining a range of android/iOS apps as part of the project scope. e.g. this might work as a one-off but if this scales up to cubeco then cubeco now has to carry the burden of a very expensive mobile developer & QC team as part of the organization.
+* Standard cube board design, but with slots for additional components to easily create a "master cube" out of a standard cube. Parts to include would be an OLED screen plus an IR receiver + remote control to function as a keypad to configure things. bunnie prefers this solution
+
+# CPU
+
+The CPU definitely needs a RAM and FLASH upgrade. The upgrade should be sufficient to enable "OTA" updateable effects (e.g. possibly 1k-8k code blocks sent by radio and written to FLASH slots that render new effects onto the cubes).
+
+Current option:
+* $4.18 @ 100 [MK22FN128VLH10](https://www.digikey.com/product-detail/en/nxp-usa-inc/MK22FN128VLH10/MK22FN128VLH10-ND/4800173) - 100 MHz, 24k RAM, 128k FLASH LQFP
+
+Some options:
+
+* $6.09 @100 [MK10DX256VLH7R](https://www.digikey.com/product-detail/en/nxp-usa-inc/MK10DX256VLH7R/MK10DX256VLH7RCT-ND/4800192) - 72 MHz, 64k RAM, 256K FLASH LQFP
+* $8.33 @ 100 [MK20DN512VLK10R](https://www.digikey.com/product-detail/en/nxp-usa-inc/MK20DN512VLK10R/568-15065-1-ND/9825570) - 100 MHz, 128k RAM, 512k FLASH LQFP
+* $3.814 @ 100 [STM32F411CCU6TR](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F411CCU6TR/497-17440-1-ND/8024099) - 100 MHz, 128k RAM, 256k FLASH QFN
+* $4.43 @ 100 [STM32F411CEU6TR](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F411CEU6TR/497-19009-1-ND/9974341) - 100 MHz, 128k RAM, 512k FLASH QFN
+* $5.04 @ 100 [STM32F412RET6TR](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F412RET6TR/497-19350-1-ND/10063375) - 100 MHz, 256k RAM, 512K FLASH LQFP
+* $5.43 @ 100 [STM32F446RCT7TR](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F446RCT7TR/497-19358-1-ND/10063383) - 180 MHz, 128k RAM, 256k FLASH, LQFP
+
+The STM32-series of CPUs definitely look the most attractive from the bang/buck perspective, but the downside is that this will require significant tooling at the HAL level to port the code base over. However, this might be warranted seeing as how the Kinetis series looks to have been abandoned by NXP after the acquisition of Freescale.
