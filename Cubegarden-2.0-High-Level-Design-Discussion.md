@@ -22,8 +22,8 @@ Many people have expressed a desire to get rid of the "master badge". Options in
 * Self-nominated and discovered master among a herd of cubes -- bunnie thinks this would be a terrible idea because if the nomination breaks it'll be impossible to find the rogue master and reset the situation (you'd have to go to all 50 cubes and individually shut them off and turn them on again)
 * "Master badge" emulated using android/iOS device + Feather -- bunnie thinks this could be challenging because now we add maintaining a range of android/iOS apps as part of the project scope. e.g. this might work as a one-off but if this scales up to cubeco then cubeco now has to carry the burden of a very expensive mobile developer & QC team as part of the organization.
 * Standard cube board design, but with slots for additional components to easily create a "master cube" out of a standard cube. Parts to include would be an OLED screen plus an IR receiver + remote control to function as a keypad to configure things. bunnie prefers this solution
-** since the cube vendor allows for a ton of different options with the same lens module we could make a mini cube or even pick something different (they had a bunny, lol..) as the easily-identifiable master.
-** I think this is also the best idea bc it eliminates any specialty hardware going forward, reducing both cost and maintenance.  The heart badges will not work in the future anyway bc of space issues.
+  * since the cube vendor allows for a ton of different options with the same lens module we could make a mini cube or even pick something different (they had a bunny, lol..) as the easily-identifiable master.
+  * (JC) I think this is also the best idea bc it eliminates any specialty hardware going forward, reducing both cost and maintenance.  The heart badges will not work in the future anyway bc of space issues. This is a good next step.
 
 # CPU
 
@@ -52,4 +52,24 @@ Propose dropping the barometer -- very little use of it in practice, and it's an
 
 Propose adding a "risk R&D" long-range IR proximity sensor. The idea is to add an IR receiver module to every cube, plus an IR blaster. Cubes will transmit IR in sequence using a baton-passing method, and measure their ambient IR environment. Changes in IR level could indicate the presence of a person near the cube, which could toggle the effect mode from e.g. a "screensaver" effect to something more interactive or battery-intensive. The IR receiver could also be dual-purposed with a remote control to assist with setup and programming of the cube.
 
+# Real World Usage
 
+How did people use the cubes?
+* dance floor
+* built a pyramid for sitting/standing on
+* people REALLY loved stacking them
+  * super tower (zomg, so high..)
+  * archway for the ultra-marathoners
+* put them on top of the speakers
+
+Notes about usage:
+* bass of the speakers triggered the single tap, changing the colors
+* people really liked sakura effect
+  * maybe more simple nature themed or complimentary color palettes with basic tap interactions would be nice
+* people liked playing whackamole
+
+Didn't use:
+* people didn't really seem to get the tilting changing the colors too much
+* simple interactions seemed to work best (color changing on tap or up turning) 
+* collaborative effect ended up only being an annoyance and constantly triggered rainbowblast when speakers were high
+* no one walked off with a cube (I think..).  Different from priceless, I think cubes as a set are less likely to walk off than one cube (Greg) on its lonesome. prob should remove no fun mode.
