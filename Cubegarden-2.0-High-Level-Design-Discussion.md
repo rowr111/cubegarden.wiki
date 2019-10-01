@@ -2,6 +2,12 @@
 
 This page serves as a starting point for topics of discussion for cubegarden 2.0
 
+# Goals / User journeys
+* We want to be able to bring cubes on our bikes and build a disco dance floor wherever we go
+* We want to encourage staggering towers of cube
+* We don't to eliminate the job of daily charging for cubes
+
+
 # Battery
 
 For sure, we need a custom, properly-sized battery pack. This will be an ongoing item of investigation to try and find an optimal pack that fits in the current mold.
