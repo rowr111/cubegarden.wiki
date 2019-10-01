@@ -52,6 +52,13 @@ Propose dropping the barometer -- very little use of it in practice, and it's an
 
 Propose adding a "risk R&D" long-range IR proximity sensor. The idea is to add an IR receiver module to every cube, plus an IR blaster. Cubes will transmit IR in sequence using a baton-passing method, and measure their ambient IR environment. Changes in IR level could indicate the presence of a person near the cube, which could toggle the effect mode from e.g. a "screensaver" effect to something more interactive or battery-intensive. The IR receiver could also be dual-purposed with a remote control to assist with setup and programming of the cube.
 
+# Physical ideas
+
+* Companion cube stickers
+* Fluffy cube
+* PANIERS
+* We want a way to transport cubes more easily, ideally on bikes
+
 # Real World Usage
 
 How did people use the cubes?
@@ -62,12 +69,6 @@ How did people use the cubes?
   * archway for the ultra-marathoners
 * put them on top of the speakers
 * spinning on a corner (thought this is mainly priceless)
-
-# Physical ideas
-* Companion cube stickers
-* Fluffy cube
-* PANIERS
-* We want a way to transport cubes more easily, ideally on bikes
 
 Notes about usage:
 * bass of the speakers triggered the single tap, changing the colors
