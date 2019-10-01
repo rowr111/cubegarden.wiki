@@ -6,8 +6,8 @@ This page serves as a starting point for topics of discussion for cubegarden 2.0
 * We want to be able to bring cubes on our bikes and build a disco dance floor wherever we go
 * We want to encourage staggering towers of cube
 * We don't to eliminate the job of daily charging for cubes
-* *JC* We want the cubes to invite play even when we aren't around or here isn't music playing 
-* *JC* We want to build off the feature design of 1.0 to create more beautiful effects
+* **(JC)** We want the cubes to invite play even when we aren't around or here isn't music playing 
+* **(JC)** We want to build off the feature design of 1.0 to create more beautiful effects
 
 # Battery
 
