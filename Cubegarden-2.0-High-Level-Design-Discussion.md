@@ -74,7 +74,7 @@ How did people use the cubes?
 * dance floor
 * built a pyramid for sitting/standing on
 * people REALLY loved stacking them
-  * super tower (zomg, so high..) - would it be possible to add some effect when they're stacked? Like a light traveling up through the tower? [@karay]
+  * super tower (zomg, so high..) - would it be possible to add some effect when they're stacked? Like a light traveling up through the tower? [@karay] - no, unfortunately, the cubes can't do this in any kind of dynamic fashion. [@rowr111]
   * archway for the ultra-marathoners
 * put them on top of the speakers
 * spinning on a corner (thought this is mainly priceless)
