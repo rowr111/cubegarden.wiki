@@ -9,6 +9,7 @@ This page serves as a starting point for topics of discussion for cubegarden 2.0
 * **(KY)** Sonic runway. But with cubes. And 2D instead of 1D. (aka sound reactivity + see the sound move + somewhat evenly spaced cubes)
 * **(JC)** We want the cubes to invite play even when we aren't around or here isn't music playing 
 * **(JC)** We want to build off the feature design of 1.0 to create more beautiful effects
+* **(JC)** I want the cubes to have a space across from camp in the future (can we delineate with a white picket fence?)
 
 # Battery
 
