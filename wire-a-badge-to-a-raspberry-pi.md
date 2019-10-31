@@ -28,5 +28,5 @@ The pin numbers are labelled on the headers on the component side of the board (
 
 Did your wires fall out? see these photos to help remind you how to wire them up:
 
-https://github.com/rowr111/cubegarden/blob/master/hardware/bm-badge-side.jpg
-https://github.com/rowr111/cubegarden/blob/master/hardware/bm-rpi-side.jpg
+![](https://github.com/rowr111/cubegarden/blob/master/hardware/bm-badge-side.jpg)
+![](https://github.com/rowr111/cubegarden/blob/master/hardware/bm-rpi-side.jpg)
