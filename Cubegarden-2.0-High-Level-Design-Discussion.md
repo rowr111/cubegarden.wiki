@@ -90,3 +90,15 @@ Didn't use:
 * simple interactions seemed to work best (color changing on tap or up turning) 
 * collaborative effect ended up only being an annoyance and constantly triggered rainbowblast when speakers were high
 * no one walked off with a cube (I think..).  Different from priceless, I think cubes as a set are less likely to walk off than one cube (Greg) on its lonesome. prob should remove no fun mode.
+
+# Changes made for Cubegarden 2.0
+* CPU switched to MK20DN512VLK10 - flash from 128kB -> 512kb; RAM from 24k->128kb
+* Radio SPI & GPIO pins remapped to accommodate the new device
+* Most other pins should be "as-is" but note that NVIC mappings are different
+* Barometer marked as DNP
+* Si1153 footprint entirely removed
+* PIR header removed
+* MMA8452 stuff option removed
+* VL53L1CXV0FY/1 laser-based TOF sensor added
+* Prox interrupt and power control signals remapped
+* I2C map check: 0x16 (GG), 0x6A (charger), 0x29 (prox), 0x77 (baro/DNP), 0x6B (gyro) - no conflicts
