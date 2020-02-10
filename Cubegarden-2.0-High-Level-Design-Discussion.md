@@ -92,14 +92,21 @@ Didn't use:
 * no one walked off with a cube (I think..).  Different from priceless, I think cubes as a set are less likely to walk off than one cube (Greg) on its lonesome. prob should remove no fun mode.
 
 # Changes made for Cubegarden 2.0
-* CPU switched to MK20DN512VLK10 - flash from 128kB -> 512kb; RAM from 24k->128kb
-* Radio SPI & GPIO pins remapped to accommodate the new device
-* Most other pins should be "as-is" but note that NVIC mappings are different
-* Barometer marked as DNP
+* CPU switched to MK20DN512VLK10
+  * flash from 128kB -> 512kb
+  * RAM from 24k->128kb
+  * Radio SPI & GPIO pins remapped to accommodate the new device
+  * Most other pins should be "as-is" but note that NVIC mappings are different
+* Barometer marked as DNP (so not populated but option to add it later)
 * Si1153 footprint entirely removed
 * PIR header removed
 * MMA8452 stuff option removed
-* VL53L1CXV0FY/1 laser-based TOF sensor added
-* Prox interrupt and power control signals remapped
+* VL53L1CXV0FY/1 laser-based TOF sensor added (experiment to see if we can use to trigger a cube with proximity)
+  * Prox interrupt and power control signals remapped
 * I2C map check: 0x16 (GG), 0x6A (charger), 0x29 (prox), 0x77 (baro/DNP), 0x6B (gyro) - no conflicts
-* Telemetry reporting: receiver should be Vishay TSOP58436 36kHz IR receiver connected to UART Rx (modify one heart badge to have this); transmitter is IR diode gated at 36kHz by UART signal on each board, triggered by button press. IR peak is 940nm. Use IR1503 transmitter, tune for 100mA current. leaded package allows for bending LED at right angle in case that is desired.
+* Telemetry reporting
+  * receiver should be Vishay TSOP58436 36kHz IR receiver connected to UART Rx (modify one heart badge to have this)
+  * transmitter is IR diode gated at 36kHz by UART signal on each board, triggered by button press. 
+  * IR peak is 940nm. Use IR1503 transmitter, tune for 100mA current. 
+  * leaded package allows for bending LED at right angle in case that is desired.
+  * Primary use case is for quick check of charge level of cube. A heart badge (maybe the master heart badge) is modified with an IR receiver. Points receiver at target cube, and presses the button on the back. Cube will loop a telemetry package via IR to the modified badge, and status info is displayed. Status info will be e.g. primarily charge percentage level and rate, so there is less guesswork in figuring out which cubes actually got charged, or if they are in fact charging.
