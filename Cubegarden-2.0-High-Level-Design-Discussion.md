@@ -102,3 +102,4 @@ Didn't use:
 * VL53L1CXV0FY/1 laser-based TOF sensor added
 * Prox interrupt and power control signals remapped
 * I2C map check: 0x16 (GG), 0x6A (charger), 0x29 (prox), 0x77 (baro/DNP), 0x6B (gyro) - no conflicts
+* Telemetry reporting: receiver should be Vishay TSOP58436 36kHz IR receiver connected to UART Rx; transmitter is IR diode gated at 36kHz by UART signal on each board, triggered by button press.
