@@ -5,7 +5,7 @@ This page serves as a starting point for topics of discussion for cubegarden 2.0
 # Goals / User journeys
 * **(KY)** We want to be able to bring cubes on our bikes and build a disco dance floor wherever we go
 * **(KY)** We want to encourage staggering towers of cube
-* **(KY)** We don't to eliminate the job of daily charging for cubes
+* **(KY)** We wan't to eliminate the job of daily charging for cubes
 * **(KY)** Sonic runway. But with cubes. And 2D instead of 1D. (aka sound reactivity + see the sound move + somewhat evenly spaced cubes)
 * **(JC)** We want the cubes to invite play even when we aren't around or here isn't music playing 
 * **(JC)** We want to build off the feature design of 1.0 to create more beautiful effects
